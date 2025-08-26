@@ -1,0 +1,59 @@
+/*global*/
+*{
+    margin: 0;
+}
+
+body{
+    background-color: rgb(15, 15, 15);
+    font-family: Palatino;
+}
+
+/*header*/
+header{
+    text-align: center;
+    background-color: rgb(255, 23, 23);
+    font-family: Garamond;
+    font-size: x-large;
+    border-bottom: 2px solid black;
+}
+
+/*main*/
+.site-main{
+    display:flex;
+    justify-content:space-between;
+    background-color: white;
+}
+
+.left-column{
+    margin-bottom: 20px;
+}
+
+.product-text{
+    color: black;
+    margin-bottom: 30px;
+    padding-left: 20px;
+    justify-content: left;
+}
+
+.product-text p{
+    font-size: 14px;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.right-column{
+    background-color: rgb(254, 253, 255);
+    border-radius: 40%;
+    border: 50px solid red;
+    margin-left: 100px;
+    margin-right: 100px;
+}
+
+.data h2{
+    margin: 80px;
+    white-space: nowrap;
+}
+
+.options{
+    text-align: center;
+}
